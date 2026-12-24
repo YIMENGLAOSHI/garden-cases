@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `TeX` · 最近推送 2026-12-15 · 27 次提交 · **千界花园 M2 系**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `TeX` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/garden-cases/commits/main) · **千界花园 M2 系**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 本会话真实犯过的每一个错的完整经过、根因与修复，公开教学。
 
@@ -65,7 +65,7 @@ PY
 
 | 项目 | 关系 |
 |---|---|
-| [garden-meta-audit](https://github.com/yimeng2026/garden-meta-audit) | 元审计历史案例 |
-| [garden-index](https://github.com/yimeng2026/garden-index) | 目录 |
+| [garden-meta-audit](https://github.com/YIMENGLAOSHI/garden-meta-audit) | 元审计历史案例 |
+| [garden-index](https://github.com/YIMENGLAOSHI/garden-index) | 目录 |
 
-**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+**完整目录**：[garden-index](https://github.com/YIMENGLAOSHI/garden-index)
