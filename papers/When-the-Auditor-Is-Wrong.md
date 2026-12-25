@@ -1,3 +1,15 @@
+---
+title: "When the Auditor Is Wrong: Three Failure Modes in Automated Proof-Debt Auditing of Lean 4 Repositories, with a Reproducible Self-Correction Protocol"
+author: "TOE-SYLVA"
+date: "2026-12-25"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "Abstract"
+  - "Introduction"
+  - "Target repositories"
+  - "The audit pipeline"
+---
 # When the Auditor Is Wrong: Three Failure Modes in Automated Proof-Debt Auditing of Lean 4 Repositories, with a Reproducible Self-Correction Protocol
 
 **Version.** v2 (2026-12-11): adds §5 external-literature audit with Wilson CI (16 papers) and a full-text spot-check of three papers. Under this preprint's own §6 immutable-DOI protocol: **concept DOI `10.5281/zenodo.25078290` (unchanged)**; v1 version DOI `10.5281/zenodo.25078291`.
